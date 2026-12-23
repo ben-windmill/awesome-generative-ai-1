@@ -167,6 +167,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 
 ### Autonomous agents
 
+- [traxy](https://traxy.ai) - AI GTM engine for B2B teams with an open-source remote MCP server (`https://api.traxy.ai/api/v1/mcp`) and CLI (`https://github.com/traxy-ai/traxy-plugin`) to find B2B leads, run ICP prospecting MCP workflows, and manage LinkedIn and email outbound. #opensource
 - [BrainSoup](https://www.nurgo-software.com/products/brainsoup) Versatile multi-LLM & multi-agent client with RAG, multi-modality, automation, code interpreter, sandboxed file system and more.
 - [Maestro](https://runmaestro.ai) - Run multiple AI coding agents in parallel with a spec-driven workflow. [#opensource](https://github.com/pedramamini/Maestro)
 - [Maxim AI](https://www.getmaxim.ai) - An enterprise-grade generative AI evaluation and observability platform.
